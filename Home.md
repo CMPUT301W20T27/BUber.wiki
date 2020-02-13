@@ -23,8 +23,8 @@ limitations under the License.
 
 ## Roles
 For this project, we decided to spit the workload into a frontend and backend guild, with a full stack / solution architect and a database admin.
-Madeeha - DBA
-Luke - Middleware and backend API
-Nick - Frontend & UI
-Mike - Frontend & UI
-FullStack & PM - Evan
+* Madeeha - DBA
+* Luke - Middleware and backend API
+* Nick - Frontend & UI
+* Mike - Frontend & UI
+* FullStack & PM - Evan
