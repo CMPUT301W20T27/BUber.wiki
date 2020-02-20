@@ -3,7 +3,7 @@
 Related Products
 https://www.uber.com/
 https://www.lyft.com/
-# Project Summary
+## Project Summary
 Buber is a simple, attractive, and easy-to-use mobile  Android application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides. We will use a new baloney currency QR-Bucks in a QR code form!
 
 ## License
