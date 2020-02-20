@@ -3,7 +3,8 @@
 Related Products
 https://www.uber.com/
 https://www.lyft.com/
-
+# Project Summary
+Buber is a simple, attractive, and easy-to-use mobile  Android application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides. We will use a new baloney currency QR-Bucks in a QR code form!
 
 ## License
 
@@ -22,7 +23,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ## Roles
-For this project, we decided to spit the workload into a frontend and backend guild, with a full stack / solution architect and a database admin.
+For this project, we decided to split the workload into a frontend and backend guild, with a full-stack/solution architect and a database admin.
 * Madeeha - DBA
 * Luke - Middleware and backend API
 * Nick - Frontend & UI
