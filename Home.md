@@ -2,8 +2,12 @@
 
 ## Project Summary
 Buber is a simple, attractive, and easy-to-use mobile  Android application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides. We will use a new baloney currency QR-Bucks in a QR code form!
+
 ## Project Contents
-[Project Part 2](Project Part 2) 
+[Project Part 2](Project Part 2.md)
+ 
+
+
 ### Team Roles
 For this project, we split the workload into a frontend and backend guild, with full-stack/solution architecture and a database admin.
 * Madeeha - DBA
