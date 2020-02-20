@@ -1,12 +1,27 @@
 # Welcome to the BUber wiki!
 
-Related Products
-https://www.uber.com/
-https://www.lyft.com/
 ## Project Summary
 Buber is a simple, attractive, and easy-to-use mobile  Android application that allows drivers to search for open and recent ride requests, and for riders to post requests for rides. We will use a new baloney currency QR-Bucks in a QR code form!
+## Project Contents
 
-## License
+### Team Roles
+For this project, we split the workload into a frontend and backend guild, with full-stack/solution architecture and a database admin.
+* Madeeha - DBA
+* Luke - Middleware and backend API
+* Nick - Frontend & UI
+* Mike - Frontend & UI
+* Evan - FullStack & PM 
+
+### Related Products  
+https://www.uber.com/  
+https://www.lyft.com/
+
+
+
+
+
+
+### License
 
 Copyright [2020] [Evan Perret-Timms]
 
@@ -22,10 +37,3 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-## Roles
-For this project, we decided to split the workload into a frontend and backend guild, with a full-stack/solution architect and a database admin.
-* Madeeha - DBA
-* Luke - Middleware and backend API
-* Nick - Frontend & UI
-* Mike - Frontend & UI
-* FullStack & PM - Evan
