@@ -5,8 +5,6 @@ Buber is a simple, attractive, and easy-to-use mobile  Android application that 
 
 ## Project Contents
  [[Project Part 2|Project Part 2]]
-### Week reports
-[Week 1 report](https://drive.google.com/open?id=1OSi0sHqdccn15i4mdokbzFgBeScykLatYEykbdlnZbo)
 
 ### Team Roles
 For this project, we split the workload into a frontend and backend guild, with full-stack/solution architecture and a database admin.
