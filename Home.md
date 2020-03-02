@@ -14,28 +14,5 @@ For this project, we split the workload into a frontend and backend guild, with 
 * Mike - Frontend & UI
 * Evan - FullStack & PM 
 
-### Related Products  
-https://www.uber.com/  
-https://www.lyft.com/
-
-
-
-
-
-
-### License
-
-Copyright [2020] [Evan Perret-Timms]
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+## [Open Source License](https://github.com/CMPUT301W20T27/BUber/blob/master/Open%20Source%20License)
 
