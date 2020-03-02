@@ -1,5 +1,5 @@
 
-# Glossery
+# Glossary
 | Key Term | Definition |
 | ------------- |:-------------|
 | **User** | A participant that uses BUber to request a ride |
@@ -12,10 +12,18 @@
 | **QR-Bucks** | We will use a new baloney currency QR-Bucks in a QR code form |
 
 # Information Sources 
-**Mood Diary** https://github.com/CMPUT301F19T20/MoodDiary
+## Used/Referenced Code
+* Mood Diary: https://github.com/CMPUT301F19T20/MoodDiary
 
+* [Github Gist by "iainconnor"](https://gist.github.com/iainconnor) : [Answer](https://gist.github.com/iainconnor/8605514)
 
+* [Gist by Github](https://github.com/github) : [Answer](https://github.com/github/gitignore/blob/master/Android.gitignore)
+
+* [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
 
 ## Related Products
 https://www.uber.com/   
 https://www.lyft.com/
+
+## References
+[[Trello Board| https://trello.com/b/tgk2n3sF/project-board]]
