@@ -14,5 +14,5 @@ For this project, we split the workload into a frontend and backend guild, with 
 * Mike - Frontend & UI
 * Evan - FullStack & PM 
 
-## [Open Source License](License.md)
+## [Open Source License](https://github.com/CMPUT301W20T27/BUber/blob/master/License.md)
 
