@@ -27,3 +27,5 @@ https://www.lyft.com/
 
 ## References
 [[Trello Board| https://trello.com/b/tgk2n3sF/project-board]]
+## Documentation 
+* [Firebace](https://firebase.google.com/docs/auth/android/manage-users)
