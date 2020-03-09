@@ -6,6 +6,7 @@
       ♢ [TrelloBoard][trello]   
 * [Project Part 3][projectpart2]   
       ♢ [StoryBoard][Stboard2]   
+      ♢ [Glossary and Information Sources][GandIsources2]      
 
 [home]: https://github.com/CMPUT301W20T27/BUber/wiki
 [projectpart2]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-2
@@ -15,3 +16,4 @@
 [trello]: https://trello.com/b/tgk2n3sF/project-board
 [projectpart2]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-3
 [Stboard2]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board
+[GandIsources2]: https://github.com/CMPUT301W20T27/BUber/wiki/Glossary-and-Information-Sources-for-part-3
