@@ -20,7 +20,9 @@
 * Mood Diary: https://github.com/CMPUT301F19T20/MoodDiary
 * Gitnore: [Github Gist by "iainconnor"](https://gist.github.com/iainconnor) : [Answer](https://gist.github.com/iainconnor/8605514)
 * Gitnore: [Gist by Github](https://github.com/github) : [Answer](https://github.com/github/gitignore/blob/master/Android.gitignore)
-* [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
+* [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)   
+* GeoSearch Calculation: [User](https://stackoverflow.com/users/75701/dommer) :  [Answer Stackoverflow](https://stackoverflow.com/questions/3694380/calculating-distance-between-two-points-using-latitude-longitude)   
+* Authentication: [User](https://stackoverflow.com/users/7081771/julfikar) :  [Answer Stackoverflow](https://stackoverflow.com/questions/39866086/change-password-with-firebase-for-android)
 
 ## Related Products
 https://www.uber.com/   
