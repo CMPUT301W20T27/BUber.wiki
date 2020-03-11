@@ -7,14 +7,16 @@
 * [Project Part 3][projectpart2]   
       ♢ [StoryBoard][Stboard2]   
       ♢ [Glossary and Information Sources][GandIsources2]      
-      ♢ [UML][UMLforpart3]
-[home]: https://github.com/CMPUT301W20T27/BUber/wiki
-[projectpart2]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-2
-[AandUML]: https://github.com/CMPUT301W20T27/BUber/wiki/Architecture-and-UML
-[Stboard]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board-1
-[GandIsources]: https://github.com/CMPUT301W20T27/BUber/wiki/Glossary-and-Information-Sources
-[trello]: https://trello.com/b/tgk2n3sF/project-board
-[projectpart2]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-3
-[Stboard2]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board
-[GandIsources2]: https://github.com/CMPUT301W20T27/BUber/wiki/Glossary-and-Information-Sources-for-part-3
-[UMLforpart3]: https://github.com/CMPUT301W20T27/BUber/wiki/UML-for-part-3
+      ♢ [UML][UMLforpart3]  
+
+
+[home]: https://github.com/CMPUT301W20T27/BUber/wiki  
+[projectpart2]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-2  
+[AandUML]: https://github.com/CMPUT301W20T27/BUber/wiki/Architecture-and-UML  
+[Stboard]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board-1  
+[GandIsources]: https://github.com/CMPUT301W20T27/BUber/wiki/Glossary-and-Information-Sources  
+[trello]: https://trello.com/b/tgk2n3sF/project-board  
+[projectpart2]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-3  
+[Stboard2]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board  
+[GandIsources2]: https://github.com/CMPUT301W20T27/BUber/wiki/Glossary-and-Information-Sources-for-part-3  
+[UMLforpart3]: https://github.com/CMPUT301W20T27/BUber/wiki/UML-for-part-3  
