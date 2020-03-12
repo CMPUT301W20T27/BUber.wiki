@@ -30,4 +30,5 @@
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBER%20Storyboard%20V.2/4.3%20Driver%20Search%20Page.png?raw=true) | Search via Geolocation Screen allows drivers to search for rides that are available in certain areas.  |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBER%20Storyboard%20V.2/4.4%20Ride%20Selection.png?raw=true) | The Trips Currently Available Screen shows a list of all currently available trips. It will display information such as the desired pickup time, start/ end addresses number of passengers, rider info, estimated payment, etc. |
 ## Storyboard Sequence
+![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBER%20Storyboard%20V.2/StoryBoardSequence.PNG?raw=true)
 
