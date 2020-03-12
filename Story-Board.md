@@ -31,4 +31,9 @@
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBER%20Storyboard%20V.2/4.4%20Ride%20Selection.png?raw=true) | The Trips Currently Available Screen shows a list of all currently available trips. It will display information such as the desired pickup time, start/ end addresses number of passengers, rider info, estimated payment, etc. |
 ## Storyboard Sequence
 ![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBER%20Storyboard%20V.2/StoryBoardSequence.PNG?raw=true)
+Starting at the login screen the User can either a) login as a Rider; b) login as a Driver; c) Create an Account - from either rider or driver the user can view d) the settings view
+a) Rider Views [2] show the different views and that the rider can go through. 
+b) Driver Views [4] show the different views that the driver can go through.
+c) Creating an account will lead the to either the Rider or Driver views
+d) Either the Rider or Driver can go to the settings screen
 
