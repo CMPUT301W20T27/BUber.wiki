@@ -6,6 +6,7 @@ Buber is a simple, attractive, and easy-to-use mobile  Android application that 
 ## Project Contents
  [[Project Part 2|Project Part 2]]   
  [[Project Part 3|Project Part 3]]
+ [[Project Part 4|Project Part 4]]
 ### Team Roles
 For this project, we split the workload into a frontend and backend guild, with full-stack/solution architecture and a database admin.
 * Madeeha - DBA
