@@ -15,8 +15,7 @@
 | Rider Views | Description |
 |-------------------------- |--------------------------|  
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/Capture.PNG?raw=true) | The main screen for riders when a request has not been made. Shows their current location - as well as a request a ride button. |
-|![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/TripBuilder.PNG?raw=true) |
-The initial Trip Builder screen automatically sets the users start point to their current location, and prompts them to choose an end point address. The start or end points can be edited, cleared, and changed. |
+|![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/TripBuilder.PNG?raw=true) |The initial Trip Builder screen automatically sets the users start point to their current location, and prompts them to choose an end point address. The start or end points can be edited, cleared, and changed. |
 ![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/TripPicker1.PNG?raw=true) |
 When choosing either a start or end location, the users is prompted to make a choice in the trip picker screen. They are able to choose a location with the search bar or the map. |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/TripPicker2.PNG?raw=true) |
