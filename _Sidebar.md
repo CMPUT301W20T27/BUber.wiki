@@ -8,7 +8,8 @@
       ♢ [StoryBoard][Stboard2]   
       ♢ [Glossary and Information Sources][GandIsources2]      
       ♢ [UML][UMLforpart3]  
-* [Project Part 4][Project Part 4]
+* [Project Part 4][projectpart4]
+      ♢ [StoryBoard][Stboard4] 
 
 
 [home]: https://github.com/CMPUT301W20T27/BUber/wiki  
@@ -21,3 +22,5 @@
 [Stboard2]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board  
 [GandIsources2]: https://github.com/CMPUT301W20T27/BUber/wiki/Glossary-and-Information-Sources-for-part-3  
 [UMLforpart3]: https://github.com/CMPUT301W20T27/BUber/wiki/UML-for-part-3  
+[projectpart4]: https://github.com/CMPUT301W20T27/BUber/wiki/Project-Part-4
+[Stboard4]: https://github.com/CMPUT301W20T27/BUber/wiki/Story-Board-for-Part-4
