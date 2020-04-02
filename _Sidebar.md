@@ -8,6 +8,7 @@
       ♢ [StoryBoard][Stboard2]   
       ♢ [Glossary and Information Sources][GandIsources2]      
       ♢ [UML][UMLforpart3]  
+* [Project Part 4][Project Part 4]
 
 
 [home]: https://github.com/CMPUT301W20T27/BUber/wiki  
