@@ -47,7 +47,7 @@
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/PaymentReceived.jpg?raw=true) | Once the QR code is scanned the driver will return to their main screen and will be notified of the receipt of payment via a toast notification on their screen. |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/RideStatusExample_LI.jpg?raw=true) | At anytime during their trip, a user can view their ride status. For the driver it shows their current status (either Pending, Enroute, Completed, or Cancelled), as well as the start/end locations of the trip. |
 
-##Storyboard Sequence
+## Storyboard Sequence
 ![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/StoryboardSequence.PNG?raw=true)
 
 The above image shows the storyboard sequence of the BUber App. The sequence is split into four groupings:
