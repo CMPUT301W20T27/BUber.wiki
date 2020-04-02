@@ -46,7 +46,16 @@
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/QRScanner.jpg?raw=true) | This image is a screenshot of the in app QR Code scanner that the driver can user to accept their riders payment. Once the trip has been completed - the rider will pay with a generated QR Code (more information is available in the rider views section above). |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/PaymentReceived.jpg?raw=true) | Once the QR code is scanned the driver will return to their main screen and will be notified of the receipt of payment via a toast notification on their screen. |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/RideStatusExample_LI.jpg?raw=true) | At anytime during their trip, a user can view their ride status. For the driver it shows their current status (either Pending, Enroute, Completed, or Cancelled), as well as the start/end locations of the trip. |
- 
+
+##Storyboard Sequence
+![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/StoryboardSequence.PNG?raw=true)
+
+The above image shows the storyboard sequence of the BUber App. The sequence is split into four groupings:
+1) Login & Create Account 
+2) Hamburger Menu and Edit Account
+3) Driver Views
+4) Rider Views
+The sequences shows how the a user is able to navigate through the BUber application by interacting with different elements in the app. Through different buttons and inputs the user will navigate through a series of activities and views - depending on if they are a driver or rider (however some such as Hamburger Menu & Edit Account are shared by both types of users).
 
 
 
