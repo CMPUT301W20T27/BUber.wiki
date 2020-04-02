@@ -6,9 +6,13 @@
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/CreateAccountScreen.jpg?raw=true) | The create account screen for BUber users. Here they can create an account that works for both driver and rider logins. |
 
 
+
+
 | Hamburger (Settings) Menu | Description |
 |-------------------------- |--------------------------|
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/DriverScreenshots/DriverScreenShots/MainActivityHamburgerMenu.jpg?raw=true) | The hamburger menu in the main activity screen. It shows the Account button (which leads to Edit Account Activity) and the Logout button which logs users out of the app - logging out brings users back to the Login Screen. |
+
+
 
 
 | Rider Views | Description |
@@ -28,6 +32,8 @@
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/QRCodePaymentScreenRider.PNG?raw=true) | When the user generates a QR Code - a payment screen with the generated code appears on their screen. The code must be scanned by the Driver to pay for and end the trip. |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/RiderRatingScreen.PNG?raw=true) | At the end of the trip - the rider is prompted to rate their driver. They can give a thumbs up (for a good driver), a thumbs down (for a poor driver), or choose to skip rating altogether. |
 |![](https://github.com/CMPUT301W20T27/BUber/blob/master/doc/BUBerScreenshotsFourPart4/RiderScreenShots/RiderScreenShots/ViewRideStatus_LI.jpg?raw=true) | At anytime during their trip, a user can view their ride status. For the rider it shows their current status (either Pending, Enroute, Completed, or Cancelled), as well as their start/end locations, current driver, and current rating. |
+
+
 
 | Driver Views | Description |
 |-------------------------- |--------------------------| 
