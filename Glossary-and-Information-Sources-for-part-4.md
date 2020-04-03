@@ -21,6 +21,8 @@
 * Gitnore: [Github Gist by "iainconnor"](https://gist.github.com/iainconnor) : [Answer](https://gist.github.com/iainconnor/8605514)
 * Gitnore: [Gist by Github](https://github.com/github) : [Answer](https://github.com/github/gitignore/blob/master/Android.gitignore)
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
+* UI Tests: [Permitions](https://medium.com/exploring-android/handling-android-runtime-permissions-in-ui-tests-981f9dc11a4e)   
+* UI Tests: [WIFI](https://stackoverflow.com/questions/13681695/can-wifi-be-switched-on-off-in-test-case-through-robotium) : [USER](https://stackoverflow.com/users/1636261/onivas)      
 
 ## Related Products
 https://www.uber.com/   
