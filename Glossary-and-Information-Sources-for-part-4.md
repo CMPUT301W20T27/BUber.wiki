@@ -14,7 +14,7 @@
 # Information Sources 
 
 ## Documentation 
-* [Firebace](https://firebase.google.com/docs/auth/android/manage-users)
+* [Firebase](https://firebase.google.com/docs/auth/android/manage-users)
 
 ## Used/Referenced Code
 * Mood Diary: https://github.com/CMPUT301F19T20/MoodDiary
@@ -23,6 +23,10 @@
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
 * UI Tests: [Permitions](https://medium.com/exploring-android/handling-android-runtime-permissions-in-ui-tests-981f9dc11a4e)   
 * UI Tests: [WIFI](https://stackoverflow.com/questions/13681695/can-wifi-be-switched-on-off-in-test-case-through-robotium) : [USER](https://stackoverflow.com/users/1636261/onivas)      
+* [Ping Place Picker](https://github.com/rtchagas/pingplacepicker)
+* [QR Generator](https://github.com/androidmads/QRGenerator)
+* [Bar Code Scanner](https://github.com/dm77/barcodescanner)
+* [Button Spinner](https://github.com/leandroBorgesFerreira/LoadingButtonAndroid)
 
 ## Related Products
 https://www.uber.com/   
